@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../updateBook/updatebook.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Find Book</h1>
+        <div class="search-box">
+            <input min="0" type="number" id="bookId" placeholder="Enter Book ID">
+            <button onclick="getBook()">Fetch Book</button>
+        </div>
+        <p id="message"></p>
+        <div id="formContainer"></div>
+        <a href="../homePage/homePage.html" class="back-btn">Back to Dashboard</a>
+    <script src="./findBook.js"></script>
+</body>
+</html>

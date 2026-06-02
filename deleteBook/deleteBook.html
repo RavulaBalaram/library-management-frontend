@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Book</title>
+    <link rel="stylesheet" href="./deleteBook.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🗑 Delete Book</h1>
+        <div class="input-box">
+            <input type="number" min="0" id="deleteId" placeholder="Enter Book ID">
+            <button onclick="deleteBook()">Delete</button>
+        </div>
+        <p id="deleteResponse"></p>
+
+        <a href="../homePage/homePage.html" class="back-btn">Back to Dashboard</a>
+    </div>
+    <script src="./deleteBook.js"></script>
+</body>
+</html>

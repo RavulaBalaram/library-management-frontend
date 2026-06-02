@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* body {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+} */
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+
+  background: linear-gradient(135deg, #0f2027, #2c5364, #00ffcc, #7f00ff);
+  background-size: 300% 300%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.hero {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 20px;
+}
+
+.text {
+  max-width: 420px;
+}
+
+.text h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.text p {
+  font-size: 18px;
+  opacity: 0.85;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.95);
+  color: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+}
+
+#response {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.tabs {
+  display: flex;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e2e8f0;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: transparent;
+  transition: 0.3s;
+}
+
+.tab.active {
+  background: #1e3c72;
+  color: white;
+}
+
+.tab:hover {
+  background: rgba(30, 60, 114, 0.2);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+#signupForm {
+  display: none;
+}
+
+form input {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #1e3c72;
+  box-shadow: 0 0 5px rgba(30, 60, 114, 0.3);
+}
+
+form button {
+  padding: 10px;
+  border: none;
+  background: #1e3c72;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #16325c;
+}
+
+form button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}

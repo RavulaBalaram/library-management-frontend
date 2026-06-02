@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Dashboard</title>
+    <link rel="stylesheet" href="./homePage.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">📚 Library</div>
+            <ul class="nav-links">
+                <li><a onclick="showSection('home')">Home</a></li>
+                <li><a onclick="showSection('books')">Dashboard</a></li>
+                <li><a onclick="showSection('profile')">Profile</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="logout-btn"><a href="../index.html">Logout</a></button>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+
+    <!-- HOME SECTION -->
+    <div id="homeSection">
+        <h1>📚 Library Management</h1>
+        <div class="btn-group">
+            <a href="../addBooks/addBook.html" class="btn">Add Book</a>
+            <a href="../findBook/findBook.html" class="btn">Find Book</a>
+            <a href="../updateBook/updatebook.html" class="btn">Update Book</a>
+            <a href="../deleteBook/deleteBook.html" class="btn">Delete Book</a>
+            <a href="../ViewBooks/viewbook.html" class="btn">View All Books</a>
+        </div>
+    </div>
+
+    <!-- BOOKS SECTION -->
+    <div id="booksSection" style="display:none;">
+        <h1>📚 Library Books Details</h1>
+        <div id="booksData" class="grid"></div>
+    </div>
+
+    <!-- PROFILE SECTION -->
+    <div id="profileSection" style="display:none;">
+        <h1>👤 Profile</h1>
+        <p><strong>Name:</strong> <span id="name"></span></p>
+        <p><strong>Email:</strong> <span id="email"></span></p>
+        <p><strong>Mobile:</strong> <span id="mobile"></span></p>
+        <p><strong>Role:</strong> <span id="roleText"></span></p>
+    </div>
+</div>
+    <script src="./homePage.js"></script>
+</body>
+
+</html>
